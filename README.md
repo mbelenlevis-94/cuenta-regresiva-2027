@@ -45,5 +45,4 @@ Logo propio. Ilustración del brindis generada con Gemini a partir del logo.
 
 Desarrollado de forma autodidacta, con asistencia de Claude (Anthropic) para la
 implementación.
-
-📧 m.belenlevis@gmail.com 
+ 
