@@ -37,8 +37,13 @@ Descargá el repositorio y abrí `index.html` en el navegador.
 
 ## Créditos
 
-Logo propio. Ilustración del brindis generada con Gemini a partir del logo. Código desarrollado con asistencia de Claude.
+Logo propio. Ilustración del brindis generada con Gemini a partir del logo.
 
-## Autora
+## 👤 Autora
 
-María Belén Levis (MBLevis)
+**María Belén Levis** — Profesional en gestión operativa, CX y e-commerce (Mercado Libre, Tienda Nube), en transición hacia roles de Gestión en el ecosistema tecnológico.
+
+Desarrollado de forma autodidacta, con asistencia de Claude (Anthropic) para la
+implementación.
+
+📧 m.belenlevis@gmail.com 
